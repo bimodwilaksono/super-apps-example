@@ -1,0 +1,26 @@
+{
+  "name": "super-apps-example",
+  "version": "1.0.0",
+  "author": "Bimo Laksono",
+  "license": "MIT",
+  "packageManager": "pnpm@10.15.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "engineStrict": true,
+  "scripts": {
+    "run:host:ios": "pnpm --filter host ios",
+    "run:host:android": "pnpm --filter host android",
+    "start": "mprocs -c mprocs/host.yaml",
+    "pods": "pnpm -r pods",
+    "pods:update": "pnpm -r pods:update",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "align-deps": "pnpm -r align-deps",
+    "check-deps": "pnpm -r check-deps"
+  },
+  "dependencies": {
+    "mprocs": "^0.7.3"
+  }
+}
